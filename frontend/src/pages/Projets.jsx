@@ -35,8 +35,8 @@ export default function Projets() {
       <p className="compteur">{visibles.length} projet(s)</p>
       {visibles.length === 0 && <p>Aucun projet ne correspond.</p>}
       <div className="grid">
-        {visibles.map((p) => (
-          <ProjetCard key={p.slug} projet={p} />
+        {visibles.map((p, i) => (
+          <ProjetCard key={p.slug} projet={p} niveauTitre="h2" prioritaire={i === 0} />
         ))}
       </div>
     </section>

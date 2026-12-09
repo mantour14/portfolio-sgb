@@ -5,7 +5,7 @@
   --texte: #1d2b27;
   --discret: #4d6159;
   --bord: #dbe7e0;
-  --accent: #1f7a58;
+  --accent: #17654a; /* contraste AA (≥ 4.5:1) même sur les tags */
   --accent-texte: #ffffff;
   --rayon: 12px;
 }
@@ -35,7 +35,7 @@ img { max-width: 100%; height: auto; display: block; }
 h1, h2, h3 { line-height: 1.25; }
 
 .container { width: min(1000px, 100% - 2rem); margin-inline: auto; }
-main.container { padding-block: 2rem 3rem; min-height: 70vh; }
+main.container { padding-block: 2rem 3rem; min-height: 100vh; } /* réserve la place : le footer ne « saute » pas (CLS) */
 
 /* Navbar */
 .navbar { background: var(--carte); border-bottom: 1px solid var(--bord); position: sticky; top: 0; z-index: 10; }
@@ -68,7 +68,8 @@ main.container { padding-block: 2rem 3rem; min-height: 70vh; }
 .projet-card > .technos { margin-bottom: 1.1rem; }
 .projet-image { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .projet-head { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; margin-top: .9rem; }
-.projet-head h3 { margin: 0; }
+.projet-head :is(h2, h3) { margin: 0; font-size: 1.17rem; }
+.card > h2 { font-size: 1.17rem; margin-top: 0; }
 .projet-head a { color: var(--texte); text-decoration: none; }
 .projet-head a:hover { text-decoration: underline; }
 .annee, .technos, .compteur, .lieu, .periode { color: var(--discret); font-size: .9rem; }

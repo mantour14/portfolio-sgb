@@ -5,7 +5,7 @@ const router = Router();
 
 router.get("/profil", (req, res) => res.json(profil));
 
-// GET /api/projets  ou  /api/projets?tag=IoT
+// GET /api/projets  ou  /api/projets?tag=AutoCAD
 router.get("/projets", (req, res) => {
   const { tag } = req.query;
   if (!tag) return res.json(projets);

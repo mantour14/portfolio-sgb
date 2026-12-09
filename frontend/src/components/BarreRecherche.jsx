@@ -6,7 +6,7 @@ export default function BarreRecherche({ valeur, onChange }) {
       <input
         id="recherche"
         type="search"
-        placeholder="co2, react, bim…"
+        placeholder="autocad, chiffrage, interphonie…"
         value={valeur}
         onChange={(e) => onChange(e.target.value)}
       />
