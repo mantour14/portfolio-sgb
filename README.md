@@ -2,7 +2,7 @@
 
 Portfolio full-stack de Mandaw Toure Seck, chargé d'études électricité (EXE, appels d'offres, chiffrage), Master Smart & Green Building à l'ESIEE-IT.
 
-**Site en ligne :** _à compléter après le déploiement Vercel_
+**Site en ligne :** https://portfolio-sgb-eight.vercel.app (API : https://portfolio-sgb-api.vercel.app)
 
 ## Stack
 - **Frontend** : React 19 + Vite + React Router
