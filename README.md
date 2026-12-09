@@ -4,6 +4,10 @@ Portfolio full-stack de Mandaw Toure Seck, chargé d'études électricité (EXE,
 
 **Site en ligne :** https://portfolio-sgb-eight.vercel.app (API : https://portfolio-sgb-api.vercel.app)
 
+![Accueil du portfolio](docs/captures/accueil.png)
+
+**Dossier de rendu (PDF) :** [docs/Dossier-Developpement-Web-Mandaw-Toure-Seck.pdf](docs/Dossier-Developpement-Web-Mandaw-Toure-Seck.pdf)
+
 ## Stack
 - **Frontend** : React 19 + Vite + React Router
 - **Backend** : Node.js + Express 5 (API JSON)
@@ -12,6 +16,11 @@ Portfolio full-stack de Mandaw Toure Seck, chargé d'études électricité (EXE,
 
 ## Fonctionnalités
 Projets filtrables · recherche · page détail · compétences · page À propos avec parcours · CV en PDF · mode sombre mémorisé.
+
+## Captures
+| Projets | Mode sombre | Mobile |
+|---|---|---|
+| ![Projets](docs/captures/projets.png) | ![Mode sombre](docs/captures/mode-sombre.png) | ![Mobile](docs/captures/mobile-projets.png) |
 
 ## Lancer en local
 Dans VS Code : `Ctrl+Maj+P` → **Tasks: Run Task** → **Démarrer le portfolio**, ou deux terminaux :
@@ -26,7 +35,8 @@ cd frontend && npm install && npm run dev   # http://localhost:5173
 portfolio-sgb/
 ├── backend/   server.js · routes/ · lib/ · data/*.json · tests.http
 ├── frontend/  src/{components,pages,hooks} · public/ (images, CV)
-└── docs/PROMPTS.md
+├── tp1/       etudiants.js · analyse.js (TP1 JavaScript)
+└── docs/      PROMPTS.md · captures/ · dossier PDF
 ```
 
 ## Mettre à jour le contenu
