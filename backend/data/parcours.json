@@ -1,10 +1,58 @@
 [
-  { "periode": "Depuis déc. 2024", "titre": "Apprenti Bureau d'études", "lieu": "Planet Energy Concept · Saint-Germain-de-la-Grange (78)", "type": "experience" },
-  { "periode": "2025 — 2027", "titre": "Master Smart & Green Building", "lieu": "ESIEE-IT, en alternance · Titre RNCP niveau 7 (Bac+5)", "type": "formation" },
-  { "periode": "2024 — 2025", "titre": "Licence Pro Coordination de projet & Objets intelligents", "lieu": "ESIEE-IT – CCI Paris IDF, en alternance", "type": "formation" },
-  { "periode": "2022 — 2024", "titre": "BTS FED — Fluides, Énergies, Domotique", "lieu": "Montigny-le-Bretonneux, en alternance", "type": "formation" },
-  { "periode": "2022 — 2024", "titre": "Apprenti Électricien", "lieu": "Planet Energy Concept · Saint-Germain-de-la-Grange (78)", "type": "experience" },
-  { "periode": "2022", "titre": "Électricien", "lieu": "SCY · Les Mureaux (78)", "type": "experience" },
-  { "periode": "2021", "titre": "Bac Pro MELEC", "lieu": "Métiers de l'Électricité et de ses Environnements Connectés, en alternance", "type": "formation" },
-  { "periode": "2019 — 2021", "titre": "Apprenti Électricien", "lieu": "BP Elec · Plaisir (78)", "type": "experience" }
+  {
+    "periode": "2025 – 2027",
+    "type": "formation",
+    "titre": "Master Manager en ingénierie informatique — Smart & Green Building",
+    "organisme": "ESIEE-IT, en alternance",
+    "description": "Titre RNCP niveau 7 (Bac+5), parcours Automatisation & Coordination de projets. Diplôme prévu en 2027."
+  },
+  {
+    "periode": "Depuis déc. 2024",
+    "type": "experience",
+    "titre": "Apprenti Bureau d'études",
+    "organisme": "Planet Energy Concept · Saint-Germain-de-la-Grange (78)",
+    "description": "Repérage, analyse et réponse aux appels d'offres ; plans d'exécution (EXE) sur AutoCAD ; consultation fournisseurs et commande de matériel ; élaboration des devis."
+  },
+  {
+    "periode": "2024 – 2025",
+    "type": "formation",
+    "titre": "Licence Pro Coordination de projet & Objets intelligents",
+    "organisme": "ESIEE-IT – CCI Paris IDF, en alternance",
+    "description": "En alternance, en parallèle de mon poste en bureau d'études."
+  },
+  {
+    "periode": "2022 – 2024",
+    "type": "experience",
+    "titre": "Apprenti Électricien",
+    "organisme": "Planet Energy Concept · Saint-Germain-de-la-Grange (78)",
+    "description": "Rénovation d'installations courants forts, de la réalisation à la maintenance ; courants faibles : contrôle d'accès, interphonie."
+  },
+  {
+    "periode": "2022 – 2024",
+    "type": "formation",
+    "titre": "BTS FED — Fluides, Énergies, Domotique",
+    "organisme": "Montigny-le-Bretonneux, en alternance",
+    "description": "En alternance, en parallèle de mon poste d'apprenti électricien chez Planet Energy Concept."
+  },
+  {
+    "periode": "2022",
+    "type": "experience",
+    "titre": "Électricien",
+    "organisme": "SCY · Les Mureaux (78)",
+    "description": "Câblage d'armoires électriques."
+  },
+  {
+    "periode": "2021",
+    "type": "formation",
+    "titre": "Bac Pro MELEC",
+    "organisme": "Métiers de l'Électricité et de ses Environnements Connectés, en alternance",
+    "description": "En alternance : les bases du métier d'électricien."
+  },
+  {
+    "periode": "2019 – 2021",
+    "type": "experience",
+    "titre": "Apprenti Électricien",
+    "organisme": "BP Elec · Plaisir (78)",
+    "description": "Installation et mise en service d'équipements électriques ; dépannage et tirage de câbles."
+  }
 ]

@@ -98,12 +98,27 @@ main.container { padding-block: 2rem 3rem; min-height: 100vh; } /* réserve la p
 .resultat { background: var(--carte); border-left: 4px solid var(--accent); padding: .8rem 1rem; border-radius: 0 var(--rayon) var(--rayon) 0; font-weight: 600; }
 
 /* À propos */
-.apropos { max-width: 720px; }
-.avatar { width: 84px; height: 84px; border-radius: 50%; background: var(--accent); color: var(--accent-texte); display: grid; place-items: center; font-size: 1.8rem; font-weight: 700; margin-bottom: 1rem; }
+.apropos { max-width: 780px; }
+.apropos-tete { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1.5rem; }
+.apropos-tete h1 { margin: 0; }
+.sous-titre { margin: .25rem 0 0; color: var(--discret); font-size: 1.1rem; }
+.avatar { flex: none; width: 84px; height: 84px; border-radius: 22px; background: var(--accent); color: var(--accent-texte); display: grid; place-items: center; font-size: 1.6rem; font-weight: 700; }
+.blocs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1rem; margin: 2rem 0; }
+.bloc h2 { font-size: 1.05rem; margin: 0 0 .5rem; }
+.bloc ul { margin: 0; padding-left: 1.1rem; }
+.bloc li { margin: .15rem 0; }
 .timeline { list-style: none; padding: 0 0 0 1.25rem; margin: 1rem 0; border-left: 3px solid var(--bord); }
-.etape { position: relative; display: grid; padding: 0 0 1.25rem 1rem; }
-.etape::before { content: ""; position: absolute; left: -1.7rem; top: .45rem; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); }
+.etape { position: relative; padding: 0 0 1.5rem 1rem; }
+.etape::before { content: ""; position: absolute; left: -1.75rem; top: .4rem; width: 13px; height: 13px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--fond); }
 .etape.formation::before { background: var(--discret); }
+.etape-tete { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
+.periode { font-weight: 700; color: var(--accent); font-size: .9rem; }
+.badge { font-size: .75rem; font-weight: 600; padding: .05rem .55rem; border-radius: 999px; border: 1px solid var(--bord); color: var(--discret); }
+.badge.experience { background: color-mix(in srgb, var(--accent) 12%, transparent); color: var(--accent); border-color: transparent; }
+.etape h3 { margin: .3rem 0 .1rem; font-size: 1.08rem; }
+.etape .lieu { margin: 0; color: var(--discret); font-style: italic; }
+.etape .description { margin: .35rem 0 0; }
+@media (max-width: 560px) { .apropos-tete { align-items: flex-start; } .avatar { width: 64px; height: 64px; font-size: 1.25rem; border-radius: 16px; } }
 
 /* États et pied de page */
 .etat { padding: 2rem 1rem; text-align: center; color: var(--discret); }
