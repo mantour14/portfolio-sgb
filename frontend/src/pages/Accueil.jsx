@@ -16,8 +16,8 @@ export default function Accueil({ profil }) {
           <Etat loading={loading} error={error} />
         ) : (
           <div className="grid">
-            {projets.slice(0, 3).map((p) => (
-              <ProjetCard key={p.slug} projet={p} />
+            {projets.slice(0, 3).map((p, i) => (
+              <ProjetCard key={p.slug} projet={p} prioritaire={i === 0} />
             ))}
           </div>
         )}

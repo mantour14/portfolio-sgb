@@ -22,6 +22,10 @@ Projets filtrables · recherche · page détail · compétences · page À propo
 |---|---|---|
 | ![Projets](docs/captures/projets.png) | ![Mode sombre](docs/captures/mode-sombre.png) | ![Mobile](docs/captures/mobile-projets.png) |
 
+## Qualité (Lighthouse)
+Mesuré sur le build de production, sur les 5 pages : **Performance 99-100 · Accessibilité 100 · Bonnes pratiques 100 · SEO 100**.
+Corrections : contraste des couleurs (AA), ordre des titres, image principale chargée en priorité, pied de page stable pendant le chargement, `robots.txt`.
+
 ## Lancer en local
 Dans VS Code : `Ctrl+Maj+P` → **Tasks: Run Task** → **Démarrer le portfolio**, ou deux terminaux :
 

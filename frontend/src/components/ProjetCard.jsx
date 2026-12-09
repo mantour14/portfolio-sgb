@@ -1,6 +1,9 @@
 import { Link } from "react-router";
 
-export default function ProjetCard({ projet }) {
+// niveauTitre : h2 sur la page Projets (sous le h1), h3 sous une section h2.
+// prioritaire : 1re image visible -> chargée tout de suite (LCP).
+export default function ProjetCard({ projet, niveauTitre = "h3", prioritaire = false }) {
+  const Titre = niveauTitre;
   const { slug, titre, resume, tags, annee, technos, image, imageAlt } = projet;
   return (
     <article className="card projet-card">
@@ -11,13 +14,15 @@ export default function ProjetCard({ projet }) {
           alt={imageAlt ?? ""}
           width="800"
           height="450"
-          loading="lazy"
+          loading={prioritaire ? "eager" : "lazy"}
+          fetchPriority={prioritaire ? "high" : "auto"}
+          decoding="async"
         />
       )}
       <div className="projet-head">
-        <h3>
+        <Titre>
           <Link to={`/projets/${slug}`}>{titre}</Link>
-        </h3>
+        </Titre>
         <span className="annee">{annee}</span>
       </div>
       <p>{resume}</p>
