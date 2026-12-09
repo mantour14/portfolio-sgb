@@ -1,0 +1,36 @@
+# Portfolio — Mandaw Toure Seck
+
+Portfolio full-stack de Mandaw Toure Seck, chargé d'études électricité (EXE, appels d'offres, chiffrage), Master Smart & Green Building à l'ESIEE-IT.
+
+**Site en ligne :** _à compléter après le déploiement Vercel_
+
+## Stack
+- **Frontend** : React 19 + Vite + React Router
+- **Backend** : Node.js + Express 5 (API JSON)
+- **Contenu** : fichiers `backend/data/*.json` (pas de base de données)
+- **Hébergement** : GitHub + Vercel (2 projets)
+
+## Fonctionnalités
+Projets filtrables · recherche · page détail · compétences · page À propos avec parcours · CV en PDF · mode sombre mémorisé.
+
+## Lancer en local
+Dans VS Code : `Ctrl+Maj+P` → **Tasks: Run Task** → **Démarrer le portfolio**, ou deux terminaux :
+
+```bash
+cd backend  && npm install && npm run dev   # http://localhost:3000
+cd frontend && npm install && npm run dev   # http://localhost:5173
+```
+
+## Structure
+```
+portfolio-sgb/
+├── backend/   server.js · routes/ · lib/ · data/*.json · tests.http
+├── frontend/  src/{components,pages,hooks} · public/ (images, CV)
+└── docs/PROMPTS.md
+```
+
+## Mettre à jour le contenu
+Modifier `backend/data/projets.json`, puis `git add . && git commit -m "…" && git push` : Vercel redéploie.
+
+## Auteur
+Mandaw Toure Seck — [GitHub](https://github.com/mantour14) · [LinkedIn](https://www.linkedin.com/in/mandaw-toure-seck)

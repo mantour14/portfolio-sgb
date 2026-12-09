@@ -1,24 +1,35 @@
-import data from "./data/portfolio.json";
+import { Routes, Route } from "react-router";
+import useApi from "./hooks/useApi.js";
+import useTheme from "./hooks/useTheme.js";
 import Navbar from "./components/Navbar.jsx";
-import Hero from "./components/Hero.jsx";
-import ProjetCard from "./components/ProjetCard.jsx";
-export default function App() {
-const { profil, projets } = data;
-return (
-<>
-<Navbar nom={profil.nom} />
-<main className="container">
-<Hero profil={profil} />
-<section id="projets">
-<h2 className="section-title">Projets</h2>
-<div className="grid">
-{projets.map((p) => (
-<ProjetCard key={p.slug} projet={p} />
-))}
-</div>
-</section>
-</main>
-</>
-);
-}
+import Footer from "./components/Footer.jsx";
+import Etat from "./components/Etat.jsx";
+import Accueil from "./pages/Accueil.jsx";
+import Projets from "./pages/Projets.jsx";
+import ProjetDetail from "./pages/ProjetDetail.jsx";
+import Competences from "./pages/Competences.jsx";
+import APropos from "./pages/APropos.jsx";
+import NotFound from "./pages/NotFound.jsx";
 
+export default function App() {
+  const { theme, basculer } = useTheme(); // appliqué dès le chargement
+  const { data: profil, loading, error } = useApi("/api/profil");
+  if (!profil) return <Etat loading={loading} error={error} />;
+
+  return (
+    <>
+      <Navbar nom={profil.nom} theme={theme} basculer={basculer} />
+      <main className="container">
+        <Routes>
+          <Route path="/" element={<Accueil profil={profil} />} />
+          <Route path="/projets" element={<Projets />} />
+          <Route path="/projets/:slug" element={<ProjetDetail />} />
+          <Route path="/competences" element={<Competences />} />
+          <Route path="/a-propos" element={<APropos profil={profil} />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </main>
+      <Footer profil={profil} />
+    </>
+  );
+}

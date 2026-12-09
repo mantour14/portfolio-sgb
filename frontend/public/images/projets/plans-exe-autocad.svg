@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d3a6b"/><stop offset="1" stop-color="#13213f"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#g)"/>
+<g fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M230 120h340v190H230z M230 215h340 M400 120v95 M300 215v95"/></g>
+<text x="400" y="400" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#fff">Plans EXE (illustration)</text>
+</svg>

@@ -1,0 +1,45 @@
+{
+  "nom": "Mandaw Toure Seck",
+  "titre": "Chargé d'études électricité — EXE, appels d'offres & chiffrage",
+  "accroche": "De l'électricien au bureau d'études : je relie l'étude technique et la réalité du chantier, au service de projets de bâtiment et d'énergie.",
+  "github": "https://github.com/mantour14",
+  "linkedin": "https://www.linkedin.com/in/mandaw-toure-seck",
+  "email": "mantour14@gmail.com",
+  "disponibilite": "Apprenti en bureau d'études · Master Smart & Green Building, ESIEE-IT (diplôme prévu en 2027)",
+  "cv": "/cv-mandaw-toure-seck.pdf",
+  "apropos": [
+    "Apprenti en bureau d'études électricité et futur diplômé Bac+5 en Smart & Green Building, je réalise des plans d'exécution (EXE) sur AutoCAD, je réponds aux appels d'offres (repérage, analyse, chiffrage) et j'élabore des devis.",
+    "Mon parcours en alternance, de l'électricien au bureau d'études, me donne une double compétence : études techniques et compréhension du chantier."
+  ],
+  "habilitations": [
+    "BR / BC",
+    "B1 · B1V · B2 · B2V"
+  ],
+  "langues": [
+    {
+      "langue": "Français",
+      "niveau": "courant"
+    },
+    {
+      "langue": "Espagnol",
+      "niveau": "bilingue"
+    },
+    {
+      "langue": "Catalan",
+      "niveau": "bilingue"
+    },
+    {
+      "langue": "Wolof",
+      "niveau": "bilingue"
+    },
+    {
+      "langue": "Anglais",
+      "niveau": "intermédiaire"
+    }
+  ],
+  "interets": [
+    "Football",
+    "Judo",
+    "Voyages : Sénégal, Italie, Espagne, Pays-Bas"
+  ]
+}

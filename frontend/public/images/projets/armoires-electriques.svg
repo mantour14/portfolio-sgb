@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a63b8"/><stop offset="1" stop-color="#1d2f5f"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#g)"/>
+<g fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><rect x="300" y="90" width="200" height="230" rx="8"/><path d="M400 90v230 M340 150h20 M340 200h20 M340 250h20 M440 150h20 M440 200h20 M440 250h20"/></g>
+<text x="400" y="400" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#fff">Armoire électrique (illustration)</text>
+</svg>

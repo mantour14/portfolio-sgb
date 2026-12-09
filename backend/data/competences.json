@@ -1,0 +1,23 @@
+[
+  { "groupe": "Études & chiffrage",
+    "items": [
+      { "nom": "Plans EXE sur AutoCAD", "niveau": 3 },
+      { "nom": "Appels d'offres & chiffrage", "niveau": 2 },
+      { "nom": "Études d'éclairage", "niveau": 2 },
+      { "nom": "Dimensionnement du matériel", "niveau": 2 }
+    ] },
+  { "groupe": "Logiciels",
+    "items": [
+      { "nom": "AutoCAD", "niveau": 3 },
+      { "nom": "Revit", "niveau": 2 },
+      { "nom": "Pack Office", "niveau": 2 },
+      { "nom": "EBP", "niveau": 2 }
+    ] },
+  { "groupe": "Terrain & coordination",
+    "items": [
+      { "nom": "Courants forts et faibles", "niveau": 3 },
+      { "nom": "Contrôle d'accès, interphonie", "niveau": 2 },
+      { "nom": "Mise en service et dépannage", "niveau": 3 },
+      { "nom": "Planning et coordination de chantier", "niveau": 2 }
+    ] }
+]

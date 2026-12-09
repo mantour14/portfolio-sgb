@@ -1,0 +1,69 @@
+[
+  {
+    "slug": "plans-exe-autocad",
+    "titre": "Plans d'exécution (EXE) sur AutoCAD",
+    "resume": "Réalisation des plans d'exécution de projets d'électricité en bureau d'études.",
+    "tags": ["Études", "AutoCAD"],
+    "annee": 2024,
+    "technos": ["AutoCAD"],
+    "image": "/images/projets/plans-exe-autocad.svg",
+    "imageAlt": "Illustration d'un plan technique de bâtiment",
+    "contexte": "Au bureau d'études de Planet Energy Concept, les installations électriques doivent être dessinées avant d'être réalisées sur chantier.",
+    "realisations": [
+      "Réalisation des plans d'exécution (EXE) sur AutoCAD",
+      "Études d'éclairage",
+      "Dimensionnement du matériel"
+    ],
+    "resultat": "Des plans exploitables par les équipes de chantier, grâce à mon expérience d'électricien."
+  },
+  {
+    "slug": "appels-offres-chiffrage",
+    "titre": "Appels d'offres, chiffrage et devis",
+    "resume": "Du repérage de l'appel d'offres à l'élaboration du devis et à la commande du matériel.",
+    "tags": ["Études", "Chiffrage"],
+    "annee": 2024,
+    "technos": ["Chiffrage", "Devis", "Consultation fournisseurs"],
+    "image": "/images/projets/appels-offres-chiffrage.svg",
+    "imageAlt": "Illustration d'un devis chiffré",
+    "contexte": "Répondre à un appel d'offres demande d'analyser le dossier, d'estimer le matériel et de consulter les fournisseurs.",
+    "realisations": [
+      "Repérage et analyse des appels d'offres",
+      "Chiffrage et élaboration des devis",
+      "Consultation des fournisseurs et commande de matériel"
+    ],
+    "resultat": "Une chaîne complète maîtrisée, de la réponse à la commande du matériel."
+  },
+  {
+    "slug": "courants-faibles",
+    "titre": "Courants faibles : contrôle d'accès et interphonie",
+    "resume": "Installation et maintenance de systèmes de contrôle d'accès et d'interphonie.",
+    "tags": ["Terrain", "Courants faibles"],
+    "annee": 2022,
+    "technos": ["Contrôle d'accès", "Interphonie", "Courants forts"],
+    "image": "/images/projets/courants-faibles.svg",
+    "imageAlt": "Illustration d'un interphone et d'un lecteur de badge",
+    "contexte": "Apprenti électricien chez Planet Energy Concept (2022-2024), en rénovation d'installations.",
+    "realisations": [
+      "Rénovation d'installations courants forts, de la réalisation à la maintenance",
+      "Courants faibles : contrôle d'accès et interphonie"
+    ],
+    "resultat": "Une connaissance concrète du terrain, que je mets au service des études."
+  },
+  {
+    "slug": "armoires-electriques",
+    "titre": "Armoires électriques et mise en service",
+    "resume": "Câblage d'armoires, installation, mise en service et dépannage d'équipements.",
+    "tags": ["Terrain"],
+    "annee": 2022,
+    "technos": ["Câblage d'armoires", "Mise en service", "Dépannage"],
+    "image": "/images/projets/armoires-electriques.svg",
+    "imageAlt": "Illustration d'une armoire électrique",
+    "contexte": "Postes d'électricien et d'apprenti électricien chez SCY (2022) et BP Elec (2019-2021).",
+    "realisations": [
+      "Câblage d'armoires électriques",
+      "Installation et mise en service d'équipements électriques",
+      "Dépannage et tirage de câbles"
+    ],
+    "resultat": "Les bases du métier d'électricien, acquises en alternance dès le Bac Pro."
+  }
+]
